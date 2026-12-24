@@ -1,4 +1,4 @@
-// One player for both rooms. "Playing" is shown only when the source itself reports it.
+// spotibai
 const Player = (() => {
   let ctl, card, key, token = 0, state, waiting;
   const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
