@@ -1,4 +1,4 @@
-// Red spider lily (Lycoris radiata) opening, drawn on canvas
+// Red spider lily nako para kay princy hahshashashahahsa
 (() => {
   const box = $('intro'), cv = $('lily'), c = cv.getContext('2d');
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
