@@ -1,4 +1,3 @@
-// Edit your words here. Photos go in assets/images/.
 const CONTENT = {
   photos: [1,2,3,4,5,6].map(n => ({ file: `photo-${n}.jpg`, caption: '67', date: ':p' })),
   kiss: { title: 'I remember our first kiss', photo: 'kiss.jpg', text: [
