@@ -1,4 +1,3 @@
-// songs from content.js, replaced per collection by published Supabase songs
 function showSongs(remote = []) {
   for (const c of ['princy', 'xavier']) {
     const own = remote.filter(s => s.collection === c);
